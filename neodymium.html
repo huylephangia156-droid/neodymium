@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neodymium (Nd - 60) | Khám Phá Nguyên Tố Đất Hiếm Nam Châm Siêu Mạnh & Laser</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        lab: {
+                            950: '#04060d',
+                            900: '#090e1c',
+                            800: '#111a30',
+                            700: '#1b2847',
+                        },
+                        ndviolet: {
+                            300: '#d8b4fe',
+                            400: '#c084fc',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                        },
+                        ndindigo: {
+                            300: '#a5b4fc',
+                            400: '#818cf8',
+                            500: '#6366f1',
+                        },
+                        ndcyan: {
+                            300: '#67e8f9',
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                        },
+                        ndamber: {
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #04060d;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* Lưới nền phòng thí nghiệm tím-chàm-lam ngọc */
+        .lab-grid {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(34, 211, 238, 0.035) 1px, transparent 1px);
+        }
+
+        /* Hiệu ứng phát sáng thẻ nguyên tố Neodymium */
+        .nd-card-glow {
+            box-shadow: 0 0 54px rgba(168, 85, 247, 0.24), inset 0 0 28px rgba(34, 211, 238, 0.1);
+            background: linear-gradient(145deg, rgba(17, 26, 48, 0.95), rgba(4, 6, 13, 0.98));
+        }
+
+        .nd-card-glow:hover {
+            box-shadow: 0 0 74px rgba(192, 132, 252, 0.38), inset 0 0 34px rgba(251, 191, 36, 0.14);
+        }
+
+        /* Thanh trượt tùy chỉnh */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #c084fc;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 0 12px rgba(192, 132, 252, 0.85);
+            border: 2px solid #04060d;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #1b2847;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="lab-grid antialiased selection:bg-ndviolet-400 selection:text-lab-950">
+
+    <!-- Thanh điều hướng cố định -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-lab-950/85 border-b border-lab-700/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-ndviolet-300 via-ndindigo-400 to-ndcyan-400 flex items-center justify-center text-lab-950 font-extrabold font-mono text-lg shadow-lg shadow-ndviolet-500/25">
+                        Nd
+                    </div>
+                    <div>
+                        <span class="font-bold text-white tracking-wide">NEODYMIUM</span>
+                        <span class="text-xs font-mono text-ndviolet-300 ml-1.5 px-1.5 py-0.5 rounded bg-ndviolet-500/15 border border-ndviolet-500/35">Z = 60</span>
+                    </div>
+                </div>
+
+                <!-- Menu điều hướng -->
+                <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-300">
+                    <a href="#atom-model" class="hover:text-ndviolet-300 transition-colors">Nguyên tử 60e⁻</a>
+                    <a href="#properties" class="hover:text-ndviolet-300 transition-colors">Thông số & Chuyển pha</a>
+                    <a href="#nd-lab" class="hover:text-ndviolet-300 transition-colors">Phòng thí nghiệm</a>
+                    <a href="#applications" class="hover:text-ndviolet-300 transition-colors">Ứng dụng & Lịch sử</a>
+                </nav>
+
+                <!-- Nút hành động nhanh -->
+                <a href="#nd-lab" class="px-3.5 py-2 rounded-lg bg-ndviolet-500/15 hover:bg-ndviolet-500/25 text-ndviolet-300 border border-ndviolet-500/40 text-xs sm:text-sm font-semibold transition-all flex items-center gap-2">
+                    <i class="fa-solid fa-magnet"></i>
+                    <span>Thí nghiệm Nd</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO BANNER & Ô NGUYÊN TỐ TUẦN HOÀN Nd (60) -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Hào quang trang trí -->
+        <div class="absolute top-12 left-1/4 w-96 h-96 bg-ndviolet-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 bg-ndcyan-500/12 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Cột giới thiệu -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-lab-800/90 border border-ndviolet-400/35 text-ndviolet-300 text-xs font-mono uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-ndviolet-400 animate-ping"></span>
+                        Nhóm Lanthanide / Đất hiếm • Chu kỳ 6 • Khối f
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Nguyên tố <span class="text-transparent bg-clip-text bg-gradient-to-r from-ndviolet-200 via-ndindigo-300 to-ndcyan-300">Neodymium</span>
+                        <span class="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2">
+                            Nam châm vĩnh cửu Nd₂Fe₁₄B, kính sắc tím nhị sắc & Laser 1064 nm
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <strong class="text-white">Neodymium (Neodymi)</strong> là kim loại đất hiếm thuộc họ Lanthanide có ánh bạc hơi ngả vàng nhạt và hiệu ứng đổi sắc tím / tím đỏ quang học đặc trưng khi thay đổi nguồn sáng. Với cấu hình electron <span class="font-mono text-ndcyan-300">[Xe] 4f⁴ 6s²</span> và trạng thái oxi hóa phổ biến <strong class="text-ndviolet-300">+3</strong>, Neodymium là nền tảng của <strong class="text-ndviolet-300">nam châm Nd₂Fe₁₄B</strong> siêu mạnh, <strong class="text-ndindigo-300">thủy tinh tím / nhị sắc</strong> và <strong class="text-ndamber-300">laser thể rắn Nd:YAG</strong>.
+                    </p>
+
+                    <!-- Các huy hiệu đặc trưng -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-ndviolet-400/40 text-ndviolet-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-magnet text-ndviolet-400"></i>
+                            Nam châm Nd₂Fe₁₄B
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-ndindigo-400/45 text-ndindigo-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-eye text-ndindigo-300"></i>
+                            Kính tím / nhị sắc quang học
+                        </span>
+                        <span class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lab-900 border border-ndcyan-400/40 text-ndcyan-300 text-xs sm:text-sm font-medium">
+                            <i class="fa-solid fa-bolt text-ndcyan-300"></i>
+                            Laser thể rắn Nd:YAG (1064 nm)
+                        </span>
+                    </div>
+
+                    <!-- Nút điều hướng hành động -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#atom-model" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-ndviolet-500 to-ndindigo-500 hover:from-ndviolet-400 hover:to-ndindigo-400 text-white font-bold shadow-lg shadow-ndviolet-500/25 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-atom"></i>
+                            Khám phá nguyên tử 60e⁻
+                        </a>
+                        <a href="#nd-lab" class="px-6 py-3.5 rounded-xl bg-lab-800 hover:bg-lab-700 text-white font-semibold border border-lab-700 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-flask-vial text-ndcyan-300"></i>
+                            Vào phòng thí nghiệm
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ô nguyên tố tuần hoàn Nd (60) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-76 sm:w-84 rounded-3xl p-6 border-2 border-ndviolet-400/60 nd-card-glow transition-all duration-500 animate-float">
+                        <!-- Hàng trên: Số hiệu & Phân bố electron 6 lớp (2, 8, 18, 22, 8, 2) -->
+                        <div class="flex justify-between items-start font-mono">
+                            <div>
+                                <span class="text-4xl font-extrabold text-ndviolet-300">60</span>
+                                <span class="block text-xs text-slate-400 mt-1">Lanthanide • Chu kỳ 6</span>
+                            </div>
+                            <div class="text-right text-xs text-slate-300 leading-tight bg-lab-950/75 px-2.5 py-1.5 rounded-xl border border-lab-700">
+                                <div>2</div>
+                                <div>8</div>
+                                <div>18</div>
+                                <div class="text-ndcyan-300 font-bold">22 <span class="text-[10px] font-normal">(4f⁴)</span></div>
+                                <div>8</div>
+                                <div class="text-ndviolet-300 font-bold">2 <span class="text-[10px] font-normal">(6s²)</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Ký hiệu hóa học Nd -->
+                        <div class="my-5 text-center relative">
+                            <div class="absolute inset-0 bg-ndviolet-400/15 blur-2xl rounded-full"></div>
+                            <div class="relative text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white via-ndviolet-200 to-ndcyan-300 drop-shadow">
+                                Nd
+                            </div>
+                            <div class="mt-2 text-2xl font-bold text-white tracking-wide">Neodymium <span class="text-base font-normal text-slate-400">(Neodymi)</span></div>
+                            <div class="text-xs font-mono text-ndcyan-300 mt-1">Kim loại đất hiếm • Khối f</div>
+                        </div>
+
+                        <!-- Nguyên tử khối & Cấu hình electron -->
+                        <div class="pt-4 border-t border-lab-700/80 flex justify-between items-center font-mono text-sm">
+                            <div>
+                                <span class="text-slate-400 text-xs block">Nguyên tử khối</span>
+                                <span class="text-white font-bold text-base">144.24 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 text-xs block">Cấu hình e⁻</span>
+                                <span class="text-ndviolet-300 font-bold">[Xe] 4f⁴ 6s²</span>
+                            </div>
+                        </div>
+
+                        <!-- Số oxi hóa phổ biến +3 -->
+                        <div class="mt-4 p-3 rounded-xl bg-lab-950/85 border border-lab-700 flex items-center justify-between text-xs font-mono">
+                            <span class="text-slate-400">Số oxi hóa phổ biến:</span>
+                            <span class="px-2.5 py-0.5 rounded bg-ndviolet-500/20 text-ndviolet-300 border border-ndviolet-400/40 font-bold">+3 (Ion Nd³⁺)</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. MÔ HÌNH NGUYÊN TỬ 2D CANVAS TƯƠNG TÁC (60e⁻) -->
+    <section id="atom-model" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-ndviolet-300">Mô phỏng quỹ đạo Bohr 2D</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Cấu Trúc Nguyên Tử Neodymium (60e⁻)</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Hạt nhân đồng vị Neodymium (<span class="font-mono text-ndcyan-300">¹⁴²Nd / ¹⁴⁴Nd</span>) gồm <strong class="text-ndviolet-300">60 proton</strong> và <strong class="text-slate-200">~82–84 neutron</strong> (mô phỏng chuẩn <strong class="text-white">60p⁺, 82n⁰</strong> cho ¹⁴²Nd phổ biến nhất) dao động nhiệt ở trung tâm, bao quanh bởi 6 lớp vỏ (<span class="font-mono text-ndcyan-300">K:2, L:8, M:18, N:22, O:8, P:2</span>). Hãy thử chuyển đổi giữa <strong class="text-ndviolet-300">Nd⁰</strong> (60e⁻) và ion <strong class="text-ndcyan-300">Nd³⁺</strong> (57e⁻).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-lab-950/90 border border-lab-700/70 rounded-3xl p-4 sm:p-8 shadow-2xl">
+
+                <!-- Khung Canvas mô hình nguyên tử -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-lab-900/85 border border-lab-800 overflow-hidden flex items-center justify-center" style="min-height: 460px;">
+                    <canvas id="atomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Thông tin hạt nhân & trạng thái hiện tại -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1">
+                        <div class="text-slate-300">Hạt nhân: <span class="text-ndviolet-300 font-bold">60p⁺</span> • <span class="text-slate-200 font-bold">82n⁰</span> <span class="text-slate-400">(¹⁴²Nd • dải ¹⁴²Nd–¹⁴⁴Nd)</span></div>
+                        <div id="atomStateBadge" class="text-ndcyan-300 font-bold">Trạng thái: Trung hòa Nd⁰ (60e⁻ • [Xe] 4f⁴ 6s²)</div>
+                    </div>
+
+                    <!-- Chú thích màu hạt -->
+                    <div class="absolute bottom-3 left-3 bg-lab-950/80 backdrop-blur px-3 py-1.5 rounded-lg border border-lab-800 text-xs font-mono flex flex-wrap gap-3">
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-ndviolet-400 inline-block"></span>Proton (60) & e⁻ 6s²</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-300 inline-block"></span>Neutron (82)</span>
+                        <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-ndcyan-400 inline-block"></span>e⁻ 4f⁴</span>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển tương tác -->
+                <div class="lg:col-span-4 space-y-5">
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800 space-y-4">
+                        <h3 class="font-bold text-white flex items-center gap-2 text-lg">
+                            <i class="fa-solid fa-sliders text-ndviolet-300"></i>
+                            Điều khiển mô hình nguyên tử
+                        </h3>
+
+                        <!-- Chuyển đổi Nd0 và Nd3+ -->
+                        <div class="space-y-1.5">
+                            <div class="text-xs font-mono text-slate-400 uppercase">Trạng thái nguyên tử & Ion hóa</div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button id="stateNd0Btn" onclick="setAtomIonState(false)" class="py-2.5 px-3 rounded-xl bg-ndviolet-400 text-lab-950 font-extrabold text-xs transition">
+                                    Nd⁰ (60e⁻)
+                                </button>
+                                <button id="stateNd3Btn" onclick="setAtomIonState(true)" class="py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition">
+                                    Nd³⁺ (57e⁻)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Nút nổi bật 4f4 6s2 & Ẩn/hiện nhãn lớp vỏ -->
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <button id="highlightValenceBtn" class="py-2.5 px-3 rounded-xl bg-ndcyan-500/15 hover:bg-ndcyan-500/25 text-ndcyan-300 border border-ndcyan-400/45 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-sparkles"></i>
+                                <span id="highlightValenceLabel">Soi 4f⁴ 6s²</span>
+                            </button>
+                            <button id="toggleLabelsBtn" class="py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-600 font-semibold text-xs transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-tag text-ndviolet-300"></i>
+                                <span id="toggleLabelsLabel">Ẩn nhãn K-P</span>
+                            </button>
+                        </div>
+
+                        <!-- Nút Tạm dừng / Tiếp tục -->
+                        <button id="toggleAtomBtn" class="w-full py-2.5 px-4 rounded-xl bg-slate-200 hover:bg-white text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-pause" id="toggleAtomIcon"></i>
+                            <span id="toggleAtomText">Tạm dừng quỹ đạo</span>
+                        </button>
+
+                        <!-- Thanh trượt tốc độ quay -->
+                        <div class="pt-1">
+                            <div class="flex justify-between text-xs font-mono mb-2">
+                                <span class="text-slate-400">Tốc độ quay electron</span>
+                                <span id="atomSpeedVal" class="text-ndviolet-300 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="atomSpeedSlider" min="0.1" max="3.0" step="0.1" value="1.0" class="w-full">
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố 6 lớp vỏ (2, 8, 18, 22, 8, 2) -->
+                    <div class="p-5 rounded-2xl bg-lab-900 border border-lab-800">
+                        <div class="flex justify-between items-center mb-3">
+                            <h4 class="text-xs font-mono uppercase text-slate-400">Phân bố 6 lớp vỏ</h4>
+                            <span id="liveElectronCountText" class="text-xs font-mono font-bold text-ndviolet-300">Tổng: 60e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-6 gap-1.5 text-center font-mono text-xs">
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">K</div>
+                                <div class="text-white font-bold text-sm mt-0.5">2</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">L</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">M</div>
+                                <div class="text-white font-bold text-sm mt-0.5">18</div>
+                            </div>
+                            <div id="shellNBox" class="p-2 rounded-lg bg-ndcyan-500/20 border border-ndcyan-400 transition-all">
+                                <div class="text-ndcyan-300">N</div>
+                                <div id="shellNCount" class="text-ndcyan-300 font-bold text-sm mt-0.5">22</div>
+                            </div>
+                            <div class="p-2 rounded-lg bg-lab-800 border border-lab-700">
+                                <div class="text-slate-400">O</div>
+                                <div class="text-white font-bold text-sm mt-0.5">8</div>
+                            </div>
+                            <div id="shellPBox" class="p-2 rounded-lg bg-ndviolet-500/20 border border-ndviolet-400 transition-all">
+                                <div class="text-ndviolet-300">P</div>
+                                <div id="shellPCount" class="text-ndviolet-300 font-bold text-sm mt-0.5">2</div>
+                            </div>
+                        </div>
+                        <p id="atomStateExplanation" class="text-xs text-slate-400 mt-3 leading-relaxed">
+                            <i class="fa-solid fa-circle-info text-ndviolet-300 mr-1"></i>
+                            Nguyên tử <strong>Nd⁰</strong> có 60e⁻ ([Xe] 4f⁴ 6s²). Khi tạo ion <strong>Nd³⁺</strong> (57e⁻), 2 electron lớp <strong>6s</strong> và 1 electron phân lớp <strong>4f</strong> tách ra, để lại cấu hình <strong>4f³</strong> đặc trưng cho từ tính và quang phổ laser/thủy tinh.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THÔNG SỐ VẬT LÝ & BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C ĐẾN 3400°C) -->
+    <section id="properties" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-ndviolet-300">Nhiệt động lực học & Tinh thể học</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Thông Số Khoa Học & Buồng Chuyển Pha</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Ở nhiệt độ phòng, Neodymium mang cấu trúc tinh thể <strong class="text-ndcyan-300">lục giác xếp chặt kép (DHCP)</strong>; khi gia nhiệt cao (khoảng <strong class="text-ndviolet-300">863°C</strong> trước khi nóng chảy ở <strong class="text-ndamber-300">1021°C</strong>) nó chuyển sang mạng <strong class="text-ndindigo-300">lập phương tâm khối (BCC)</strong> và hóa hơi ở <strong class="text-ndcyan-300">3074°C</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Bảng thông số chuẩn -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-table-list text-ndviolet-300"></i>
+                        Bảng Thông Số Vật Lý & Hóa Học Chuẩn
+                    </h3>
+                    <div class="divide-y divide-lab-800 text-sm">
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Số hiệu nguyên tử</span>
+                            <span class="font-mono font-bold text-ndviolet-300">60 (Nd)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Khối lượng nguyên tử chuẩn</span>
+                            <span class="font-mono font-bold text-white">144.24 u</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ nóng chảy</span>
+                            <span class="font-mono font-bold text-ndamber-300">1021 °C (1294 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Nhiệt độ sôi</span>
+                            <span class="font-mono font-bold text-ndcyan-300">3074 °C (3347 K)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Khối lượng riêng (ở 20°C)</span>
+                            <span class="font-mono font-bold text-white">7.01 g/cm³</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Cấu trúc tinh thể (nhiệt độ thường)</span>
+                            <span class="font-mono font-bold text-ndcyan-300 text-right">Lục giác xếp chặt kép (DHCP)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Pha rắn gần điểm nóng chảy (~863°C)</span>
+                            <span class="font-mono font-bold text-ndindigo-300 text-right">Lập phương tâm khối (BCC)</span>
+                        </div>
+                        <div class="py-3 flex justify-between items-center">
+                            <span class="text-slate-400">Cấu hình electron</span>
+                            <span class="font-mono font-bold text-ndviolet-300">[Xe] 4f⁴ 6s²</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buồng mô phỏng 2D Canvas chuyển pha (-200°C -> 3400°C) -->
+                <div class="lg:col-span-6 bg-lab-900/90 border border-lab-700/70 rounded-3xl p-6 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
+                            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-temperature-high text-ndviolet-300"></i>
+                                Buồng Chuyển Pha Nhiệt Độ (-200°C → 3400°C)
+                            </h3>
+                            <span id="phaseBadge" class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-ndviolet-500/15 text-ndviolet-300 border border-ndviolet-400/40">
+                                THỂ RẮN (MẠNG DHCP)
+                            </span>
+                        </div>
+
+                        <!-- Canvas hạt nguyên tử Neodymium -->
+                        <div class="relative rounded-2xl bg-lab-950 border border-lab-800 overflow-hidden mb-5" style="height: 265px;">
+                            <canvas id="phaseCanvas" class="w-full h-full block"></canvas>
+                            <div id="phaseDescOverlay" class="absolute bottom-3 left-3 right-3 bg-lab-900/90 backdrop-blur px-3 py-2 rounded-xl border border-lab-700 text-xs text-slate-300">
+                                Ở 25°C, các nguyên tử Neodymium xếp trật tự theo mạng lục giác xếp chặt kép (DHCP).
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thanh trượt nhiệt độ (-200°C đến 3400°C) -->
+                    <div class="space-y-4 bg-lab-950/75 p-4 rounded-2xl border border-lab-800">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-400 uppercase">Điều chỉnh nhiệt độ</span>
+                            <div class="font-mono text-xl font-extrabold text-ndviolet-300">
+                                <span id="tempDisplay">25</span> °C <span class="text-xs text-slate-400 font-normal">(<span id="kelvinDisplay">298</span> K)</span>
+                            </div>
+                        </div>
+
+                        <input type="range" id="tempSlider" min="-200" max="3400" step="5" value="25" class="w-full">
+
+                        <!-- 4 nút chọn nhanh: Rắn DHCP (25°C), BCC gần nóng chảy (900°C), Lỏng (1200°C), Khí (3200°C) -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
+                            <button onclick="setTemp(25)" class="py-1.5 px-2 rounded-lg bg-ndviolet-500/15 hover:bg-ndviolet-500/25 text-xs font-mono text-ndviolet-300 border border-ndviolet-500/35 transition">
+                                Rắn DHCP (25°C)
+                            </button>
+                            <button onclick="setTemp(900)" class="py-1.5 px-2 rounded-lg bg-ndindigo-500/15 hover:bg-ndindigo-500/25 text-xs font-mono text-ndindigo-300 border border-ndindigo-500/35 transition">
+                                BCC (900°C)
+                            </button>
+                            <button onclick="setTemp(1200)" class="py-1.5 px-2 rounded-lg bg-ndamber-500/15 hover:bg-ndamber-500/25 text-xs font-mono text-ndamber-300 border border-ndamber-500/35 transition">
+                                Lỏng (1200°C)
+                            </button>
+                            <button onclick="setTemp(3200)" class="py-1.5 px-2 rounded-lg bg-ndcyan-500/15 hover:bg-ndcyan-500/25 text-xs font-mono text-ndcyan-300 border border-ndcyan-500/35 transition">
+                                Khí (3200°C)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PHÒNG THÍ NGHIỆM NEODYMIUM 3 CHẾ ĐỘ TƯƠNG TÁC -->
+    <section id="nd-lab" class="py-16 border-t border-lab-800/80 bg-lab-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-mono uppercase tracking-widest text-ndcyan-300">Phòng thí nghiệm tương tác 3 chế độ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Khám Phá Từ Tính, Quang Phổ Thủy Tinh & Laser Nd:YAG</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                    Quan sát trực tiếp 3 công nghệ đặc trưng của Neodymium: <strong class="text-ndviolet-300">Nam châm vĩnh cửu Nd₂Fe₁₄B</strong> & so sánh tích năng lượng từ <span class="font-mono text-ndcyan-300">(BH)max</span>, <strong class="text-ndindigo-300">Kính nhị sắc / tím hấp thụ ~580 nm</strong>, và <strong class="text-ndamber-300">Laser thể rắn Nd:YAG bước sóng 1064 nm</strong>.
+                </p>
+            </div>
+
+            <div class="bg-lab-950 border border-lab-700/80 rounded-3xl p-4 sm:p-8 shadow-2xl space-y-6">
+
+                <!-- 3 nút chuyển chế độ thí nghiệm -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <button id="ndLabBtn1" onclick="selectNdLabMode(1)" class="py-3 px-4 rounded-xl bg-ndviolet-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-ndviolet-500/20">
+                        <i class="fa-solid fa-magnet"></i>
+                        <span>1. Nam châm Nd₂Fe₁₄B & (BH)max</span>
+                    </button>
+                    <button id="ndLabBtn2" onclick="selectNdLabMode(2)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-eye text-ndindigo-300"></i>
+                        <span>2. Kính nhị sắc & Hấp thụ ~580 nm</span>
+                    </button>
+                    <button id="ndLabBtn3" onclick="selectNdLabMode(3)" class="py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-bolt text-ndamber-300"></i>
+                        <span>3. Laser thể rắn Nd:YAG (1064 nm)</span>
+                    </button>
+                </div>
+
+                <!-- Thanh phương trình / Nguyên lý -->
+                <div class="p-4 rounded-2xl bg-lab-900 border border-lab-800 text-center space-y-1">
+                    <div id="ndLabSubtitle" class="text-xs font-mono text-slate-400 uppercase">HỢP KIM TỪ CỨNG Nd₂Fe₁₄B • MẬT ĐỘ NĂNG LƯỢNG TỪ (BH)max VƯỢT TRỘI</div>
+                    <div id="ndLabEquation" class="font-mono text-base sm:text-xl font-bold text-white">
+                        <span class="text-ndviolet-300">Nd₂Fe₁₄B (Miền từ sắp xếp đồng pha)</span> → <span class="text-ndcyan-300">(BH)max cao</span> • <span class="text-ndamber-300">Quay rotor động cơ & từ thông mạnh</span>
+                    </div>
+                </div>
+
+                <!-- Khung Canvas mô phỏng phòng thí nghiệm -->
+                <div class="relative rounded-2xl overflow-hidden border border-lab-800 bg-lab-900" style="height: 400px;">
+                    <canvas id="ndLabCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- Trạng thái góc trên trái -->
+                    <div class="absolute top-3 left-3 bg-lab-950/85 backdrop-blur px-3.5 py-2 rounded-xl border border-lab-700 text-xs font-mono space-y-1 max-w-md">
+                        <div>Trạng thái: <span id="ndLabStatus" class="text-ndviolet-300 font-bold">Nam châm Nd₂Fe₁₄B đang định hướng miền từ & quay rotor</span></div>
+                        <div id="ndLabSubStatus" class="text-slate-300">So sánh tích năng lượng từ (BH)max: Nd₂Fe₁₄B vượt trội so với Ferrite & SmCo thông thường.</div>
+                    </div>
+
+                    <!-- Khu vực nút điều khiển động theo chế độ -->
+                    <div id="ndLabActions" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-wrap justify-center gap-3 w-full px-4">
+                        <!-- Cập nhật bằng JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Giải thích chi tiết cho từng chế độ -->
+                <div id="ndLabExplanation" class="p-4 rounded-2xl bg-lab-900/80 border border-lab-800 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong class="text-ndviolet-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích nam châm Nd₂Fe₁₄B:</strong> Cấu trúc tinh thể tứ giác của pha <strong>Nd₂Fe₁₄B</strong> kết hợp dị hướng từ tinh thể lớn của ion <strong>Nd³⁺</strong> với momen từ cao của sắt (<strong>Fe</strong>), tạo ra tích năng lượng từ cực đại <span class="font-mono text-ndcyan-300">(BH)max</span> rất cao — cho phép chế tạo các nam châm gọn nhẹ nhưng lực hút và lực kháng từ mạnh cho xe điện, tua-bin gió và thiết bị chính xác.
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ỨNG DỤNG THỰC TIỄN, LỊCH SỬ KHÁM PHÁ & KHAI THÁC / TÁI CHẾ -->
+    <section id="applications" class="py-16 border-t border-lab-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+            <!-- Phần 5A: Các thẻ ứng dụng thực tiễn -->
+            <div>
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-xs font-mono uppercase tracking-widest text-ndviolet-300">Ứng dụng công nghiệp & đời sống</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2">Vai Trò Thực Tiễn Của Neodymium</h2>
+                    <p class="text-slate-400 mt-3 text-sm sm:text-base">
+                        Từ động cơ truyền động điện hiệu suất cao đến laser y tế – công nghiệp và kính quang học đặc biệt.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 1. Nam châm NdFeB trong động cơ xe điện & tua-bin gió -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-ndviolet-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ndviolet-500/15 border border-ndviolet-400/35 flex items-center justify-center text-ndviolet-300 text-xl">
+                            <i class="fa-solid fa-car-battery"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Nam Châm NdFeB (Xe Điện & Tua-Bin Gió)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Nam châm vĩnh cửu <strong>Nd₂Fe₁₄B</strong> là thành phần cốt lõi trong rotor của nhiều động cơ đồng bộ nam châm vĩnh cửu trên xe điện, máy phát điện của tua-bin gió công suất lớn, ổ đĩa và thiết bị âm thanh nhỏ gọn.
+                        </p>
+                    </div>
+
+                    <!-- 2. Laser thể rắn Nd:YAG (1064 nm) -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-ndamber-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ndamber-500/15 border border-ndamber-400/35 flex items-center justify-center text-ndamber-300 text-xl">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Laser Thể Rắn Nd:YAG (1064 nm)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Tinh thể <strong>Yttrium Aluminium Garnet (YAG)</strong> pha tạp ion <span class="font-mono text-ndcyan-300">Nd³⁺</span> phát bức xạ laser hồng ngoại gần chuẩn trực ở <strong>1064 nm</strong> (cùng các bội tần như 532 nm xanh lục), ứng dụng trong cắt hàn chính xác, đo khoảng cách và phẫu thuật/điều trị y khoa.
+                        </p>
+                    </div>
+
+                    <!-- 3. Thủy tinh tím / nhị sắc & kính lọc quang học -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-ndindigo-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ndindigo-500/15 border border-ndindigo-400/35 flex items-center justify-center text-ndindigo-300 text-xl">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Thủy Tinh Tím / Nhị Sắc & Kính Lọc</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Thủy tinh chứa Neodymium có các dải hấp thụ đặc trưng quanh <strong>~580 nm</strong>, tạo sắc tím thanh lịch và hiệu ứng đổi sắc tím – tím đỏ dưới các loại ánh sáng khác nhau, đồng thời dùng làm kính lọc hiệu chuẩn quang phổ.
+                        </p>
+                    </div>
+
+                    <!-- 4. Lịch sử từ Didymium (1841) đến Welsbach (1885) -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-ndcyan-400/50 transition-all space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-ndcyan-500/15 border border-ndcyan-400/35 flex items-center justify-center text-ndcyan-300 text-xl">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Từ "Didymium" (1841) Đến Welsbach (1885)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Năm <strong>1841</strong>, <strong>Carl Gustaf Mosander</strong> tách được hỗn hợp mà ông gọi là <em>didymium</em>. Đến năm <strong>1885</strong>, <strong>Carl Auer von Welsbach</strong> tách thành công nó thành <strong>Neodymium</strong> (từ tiếng Hy Lạp <em>neos</em> = mới + <em>didymos</em> = sinh đôi) và <strong>Praseodymium</strong>.
+                        </p>
+                    </div>
+
+                    <!-- 5. Khai thác & tái chế đất hiếm hiện đại -->
+                    <div class="p-6 rounded-3xl bg-lab-900/90 border border-lab-800 hover:border-emerald-400/50 transition-all space-y-3 md:col-span-2 lg:col-span-2">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-400/15 border border-emerald-400/35 flex items-center justify-center text-emerald-300 text-xl">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Khai Thác & Tái Chế Đất Hiếm Hiện Đại</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Neodymium chủ yếu được chiết tách từ các khoáng vật đất hiếm như <strong>bastnäsite</strong> và <strong>monazite</strong> thông qua tuyển nổi, thủy luyện và chiết dung môi trước khi điện phân kim loại. Ngày nay, <strong>tái chế nam châm NdFeB</strong> từ động cơ điện, tua-bin gió và thiết bị điện tử phế thải đang được đẩy mạnh để giảm phụ thuộc khai thác nguyên sinh và hạ thấp dấu chân môi trường.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-lab-800 py-8 bg-lab-950 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-1.5">
+            <div class="font-mono text-slate-400">
+                NGUYÊN TỐ HÓA HỌC NEODYMIUM (Nd • Z = 60) — TÀI LIỆU KHOA HỌC TƯƠNG TÁC
+            </div>
+            <p>Mô phỏng nguyên tử 60e⁻ ([Xe] 4f⁴ 6s²), chuyển pha tinh thể DHCP/BCC và phòng thí nghiệm Nd₂Fe₁₄B, kính nhị sắc & laser Nd:YAG.</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT TÍCH HỢP TOÀN BỘ MÔ HÌNH TƯƠNG TÁC -->
+    <script>
+        /* =========================================================================
+           1. MÔ HÌNH NGUYÊN TỬ NEODYMIUM 2D CANVAS (60 ELECTRONS - Nd0 / Nd3+)
+           ========================================================================= */
+        const atomCanvas = document.getElementById('atomCanvas');
+        const atomCtx = atomCanvas.getContext('2d');
+
+        let atomRunning = true;
+        let atomSpeed = 1.0;
+        let showAtomLabels = true;
+        let highlightValence = true;
+        let isNd3Plus = false; // false: Nd0 (60e-), true: Nd3+ (57e-)
+        let ionEjectProgress = 0; // 0..1 khi tách 2e lớp 6s và 1e lớp 4f
+        let atomAngleOffset = 0;
+
+        // 6 lớp vỏ của Neodymium: K(2), L(8), M(18), N(22: gồm 18 + 4e 4f4), O(8), P(2: 6s2)
+        const shells = [
+            { name: 'K', count: 2,  speed: 0.028, color: '#cbd5e1' },
+            { name: 'L', count: 8,  speed: -0.021, color: '#94a3b8' },
+            { name: 'M', count: 18, speed: 0.016, color: '#64748b' },
+            { name: 'N', count: 22, speed: -0.012, color: '#22d3ee', has4f4: true },
+            { name: 'O', count: 8,  speed: 0.010, color: '#a5b4fc' },
+            { name: 'P', count: 2,  speed: 0.015, color: '#c084fc', is6s2: true }
+        ];
+
+        // Tạo các hạt Proton (60) và Neutron (82) đại diện trong hạt nhân ¹⁴²Nd (dải ¹⁴²Nd–¹⁴⁴Nd)
+        const nucleons = [];
+        for (let i = 0; i < 48; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const dist = Math.random() * 15;
+            nucleons.push({
+                dx: Math.cos(angle) * dist,
+                dy: Math.sin(angle) * dist,
+                isProton: i % 2 === 0,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+
+        function resizeAtomCanvas() {
+            const rect = atomCanvas.parentElement.getBoundingClientRect();
+            atomCanvas.width = rect.width;
+            atomCanvas.height = rect.height;
+        }
+
+        function setAtomIonState(toIon) {
+            isNd3Plus = toIon;
+            const btn0 = document.getElementById('stateNd0Btn');
+            const btn3 = document.getElementById('stateNd3Btn');
+            const badge = document.getElementById('atomStateBadge');
+            const liveCount = document.getElementById('liveElectronCountText');
+            const shellNCount = document.getElementById('shellNCount');
+            const shellPCount = document.getElementById('shellPCount');
+            const expl = document.getElementById('atomStateExplanation');
+
+            if (!toIon) {
+                btn0.className = 'py-2.5 px-3 rounded-xl bg-ndviolet-400 text-lab-950 font-extrabold text-xs transition';
+                btn3.className = 'py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+                badge.textContent = 'Trạng thái: Trung hòa Nd⁰ (60e⁻ • [Xe] 4f⁴ 6s²)';
+                badge.className = 'text-ndcyan-300 font-bold';
+                liveCount.textContent = 'Tổng: 60e⁻';
+                shellNCount.textContent = '22';
+                shellPCount.textContent = '2';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-ndviolet-300 mr-1"></i>Nguyên tử <strong>Nd⁰</strong> có 60e⁻ ([Xe] 4f⁴ 6s²). Khi tạo ion <strong>Nd³⁺</strong> (57e⁻), 2 electron lớp <strong>6s</strong> và 1 electron phân lớp <strong>4f</strong> tách ra, để lại cấu hình <strong>4f³</strong> đặc trưng cho từ tính và quang phổ laser/thủy tinh.`;
+            } else {
+                btn3.className = 'py-2.5 px-3 rounded-xl bg-ndcyan-400 text-lab-950 font-extrabold text-xs transition';
+                btn0.className = 'py-2.5 px-3 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs transition';
+                badge.textContent = 'Trạng thái: Ion Nd³⁺ (57e⁻ • Đã tách 6s² & 1e⁻ 4f)';
+                badge.className = 'text-ndviolet-300 font-bold';
+                liveCount.textContent = 'Tổng: 57e⁻';
+                shellNCount.textContent = '21';
+                shellPCount.textContent = '0';
+                expl.innerHTML = `<i class="fa-solid fa-circle-info text-ndcyan-300 mr-1"></i>Ion <strong>Nd³⁺</strong> (57e⁻) nhường 2 electron lớp <strong>6s²</strong> và 1 electron <strong>4f</strong>, giữ lại 3 electron chưa ghép đôi ở phân lớp <strong>4f³</strong> tạo nên momen từ mạnh và các chuyển mức quang học đặc trưng.`;
+            }
+        }
+
+        function drawAtom() {
+            const w = atomCanvas.width;
+            const h = atomCanvas.height;
+            const cx = w / 2;
+            const cy = h / 2;
+            const maxRadius = Math.min(w, h) * 0.43;
+            const baseStep = maxRadius / shells.length;
+
+            atomCtx.clearRect(0, 0, w, h);
+
+            const targetIon = isNd3Plus ? 1 : 0;
+            ionEjectProgress += (targetIon - ionEjectProgress) * 0.08;
+
+            // Hào quang hạt nhân
+            const nucGrad = atomCtx.createRadialGradient(cx, cy, 2, cx, cy, 42);
+            nucGrad.addColorStop(0, 'rgba(192, 132, 252, 0.5)');
+            nucGrad.addColorStop(0.6, 'rgba(34, 211, 238, 0.2)');
+            nucGrad.addColorStop(1, 'rgba(4, 6, 13, 0)');
+            atomCtx.fillStyle = nucGrad;
+            atomCtx.beginPath();
+            atomCtx.arc(cx, cy, 42, 0, Math.PI * 2);
+            atomCtx.fill();
+
+            // Dao động nhiệt các hạt proton & neutron trong hạt nhân
+            const tSec = performance.now() * 0.005;
+            nucleons.forEach(n => {
+                const vibX = Math.cos(tSec + n.phase) * 1.15;
+                const vibY = Math.sin(tSec * 1.2 + n.phase) * 1.15;
+                atomCtx.fillStyle = n.isProton ? '#c084fc' : '#cbd5e1';
+                atomCtx.beginPath();
+                atomCtx.arc(cx + n.dx + vibX, cy + n.dy + vibY, 3.6, 0, Math.PI * 2);
+                atomCtx.fill();
+            });
+
+            // Vẽ 6 quỹ đạo & 60 electron
+            shells.forEach((shell, sIdx) => {
+                const r = baseStep * (sIdx + 1.15);
+
+                if (showAtomLabels) {
+                    atomCtx.beginPath();
+                    atomCtx.arc(cx, cy, r, 0, Math.PI * 2);
+                    if (shell.has4f4 || shell.is6s2) {
+                        atomCtx.strokeStyle = 'rgba(192, 132, 252, 0.38)';
+                        atomCtx.lineWidth = 1.4;
+                        atomCtx.setLineDash(shell.is6s2 ? [5, 5] : []);
+                    } else {
+                        atomCtx.strokeStyle = 'rgba(148, 163, 184, 0.18)';
+                        atomCtx.lineWidth = 1;
+                        atomCtx.setLineDash([]);
+                    }
+                    atomCtx.stroke();
+                    atomCtx.setLineDash([]);
+
+                    atomCtx.fillStyle = shell.is6s2 ? '#d8b4fe' : (shell.has4f4 ? '#67e8f9' : '#94a3b8');
+                    atomCtx.font = 'bold 11px JetBrains Mono';
+                    atomCtx.textAlign = 'center';
+                    atomCtx.fillText(shell.name, cx, cy - r - 4);
+                }
+
+                for (let i = 0; i < shell.count; i++) {
+                    const angle = (i / shell.count) * Math.PI * 2 + atomAngleOffset * shell.speed * 40;
+
+                    // 4 electron cuối của lớp N đại diện nhóm 4f4; 1 trong số đó tách ra khi tạo Nd3+
+                    const is4fGroup = shell.has4f4 && (i >= shell.count - 4);
+                    const isEjected4f = shell.has4f4 && (i === shell.count - 1);
+                    const is6sGroup = shell.is6s2;
+
+                    const isEjected = isEjected4f || is6sGroup;
+                    const extraDist = isEjected ? ionEjectProgress * 115 : 0;
+                    const alphaVal = isEjected ? Math.max(0.12, 1 - ionEjectProgress * 0.88) : 1;
+
+                    const ex = cx + Math.cos(angle) * (r + extraDist);
+                    const ey = cy + Math.sin(angle) * (r + extraDist);
+
+                    atomCtx.globalAlpha = alphaVal;
+
+                    if ((is4fGroup || is6sGroup) && highlightValence) {
+                        const dotCol = is6sGroup ? '#d8b4fe' : '#67e8f9';
+                        const glowCol = is6sGroup ? 'rgba(192, 132, 252, 0.92)' : 'rgba(34, 211, 238, 0.92)';
+
+                        const glow = atomCtx.createRadialGradient(ex, ey, 1, ex, ey, 15);
+                        glow.addColorStop(0, glowCol);
+                        glow.addColorStop(1, 'rgba(4, 6, 13, 0)');
+                        atomCtx.fillStyle = glow;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 15, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        atomCtx.fillStyle = dotCol;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 5.2, 0, Math.PI * 2);
+                        atomCtx.fill();
+
+                        if (showAtomLabels && (isEjected4f || (is6sGroup && i === 0))) {
+                            atomCtx.fillStyle = dotCol;
+                            atomCtx.font = 'bold 10px JetBrains Mono';
+                            const tag = is6sGroup
+                                ? (ionEjectProgress > 0.5 ? '-2e⁻ (6s)' : '6s²')
+                                : (ionEjectProgress > 0.5 ? '-1e⁻ (4f)' : '4f⁴');
+                            atomCtx.fillText(tag, ex + 16, ey - 8);
+                        }
+                    } else {
+                        atomCtx.fillStyle = shell.color;
+                        atomCtx.beginPath();
+                        atomCtx.arc(ex, ey, 3, 0, Math.PI * 2);
+                        atomCtx.fill();
+                    }
+
+                    atomCtx.globalAlpha = 1;
+                }
+            });
+
+            if (atomRunning) {
+                atomAngleOffset += 0.015 * atomSpeed;
+            }
+            requestAnimationFrame(drawAtom);
+        }
+
+        // Sự kiện nút điều khiển mô hình nguyên tử
+        document.getElementById('highlightValenceBtn').addEventListener('click', () => {
+            highlightValence = !highlightValence;
+            document.getElementById('highlightValenceLabel').textContent = highlightValence ? 'Soi 4f⁴ 6s²' : 'Bật soi 4f⁴ 6s²';
+        });
+
+        document.getElementById('toggleLabelsBtn').addEventListener('click', () => {
+            showAtomLabels = !showAtomLabels;
+            document.getElementById('toggleLabelsLabel').textContent = showAtomLabels ? 'Ẩn nhãn K-P' : 'Hiện nhãn K-P';
+        });
+
+        document.getElementById('toggleAtomBtn').addEventListener('click', () => {
+            atomRunning = !atomRunning;
+            document.getElementById('toggleAtomText').textContent = atomRunning ? 'Tạm dừng quỹ đạo' : 'Tiếp tục quỹ đạo';
+            document.getElementById('toggleAtomIcon').className = atomRunning ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+        });
+
+        document.getElementById('atomSpeedSlider').addEventListener('input', (e) => {
+            atomSpeed = parseFloat(e.target.value);
+            document.getElementById('atomSpeedVal').textContent = atomSpeed.toFixed(1) + 'x';
+        });
+
+
+        /* =========================================================================
+           2. BUỒNG CHUYỂN PHA NHIỆT ĐỘ (-200°C -> 3400°C, DHCP -> BCC -> LỎNG -> KHÍ)
+           ========================================================================= */
+        const phaseCanvas = document.getElementById('phaseCanvas');
+        const phaseCtx = phaseCanvas.getContext('2d');
+        const tempSlider = document.getElementById('tempSlider');
+        let currentTemp = 25;
+        let phaseParticles = [];
+
+        function initPhaseParticles() {
+            const rect = phaseCanvas.parentElement.getBoundingClientRect();
+            phaseCanvas.width = rect.width;
+            phaseCanvas.height = rect.height;
+
+            phaseParticles = [];
+            const cols = 10;
+            const rows = 5;
+            const spacingX = 28;
+            const spacingY = 25;
+            const startX = (phaseCanvas.width - (cols - 1) * spacingX) / 2;
+            const startY = phaseCanvas.height - 142;
+
+            for (let r = 0; r < rows; r++) {
+                const offset = (r % 2 === 1) ? spacingX * 0.45 : 0;
+                for (let c = 0; c < cols; c++) {
+                    const homeX = startX + c * spacingX + offset - spacingX * 0.2;
+                    const homeY = startY + r * spacingY;
+                    phaseParticles.push({
+                        homeX, homeY,
+                        x: homeX, y: homeY,
+                        vx: (Math.random() - 0.5) * 2.2,
+                        vy: (Math.random() - 0.5) * 2.2
+                    });
+                }
+            }
+        }
+
+        function setTemp(val) {
+            tempSlider.value = val;
+            updateTempUI(val);
+        }
+
+        function updateTempUI(temp) {
+            currentTemp = parseInt(temp);
+            document.getElementById('tempDisplay').textContent = currentTemp;
+            document.getElementById('kelvinDisplay').textContent = Math.round(currentTemp + 273.15);
+
+            const badge = document.getElementById('phaseBadge');
+            const desc = document.getElementById('phaseDescOverlay');
+
+            if (currentTemp < 863) {
+                badge.textContent = 'THỂ RẮN (MẠNG DHCP)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-ndviolet-500/15 text-ndviolet-300 border border-ndviolet-400/40';
+                desc.textContent = `Ở ${currentTemp}°C (< 863°C), các nguyên tử Neodymium xếp trật tự theo mạng lục giác xếp chặt kép (DHCP).`;
+            } else if (currentTemp < 1021) {
+                badge.textContent = 'THỂ RẮN (CHUYỂN PHA BCC)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-ndindigo-500/20 text-ndindigo-300 border border-ndindigo-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (863°C – 1021°C), pha rắn chuyển sang mạng lập phương tâm khối (BCC) trước khi nóng chảy ở 1021°C.`;
+            } else if (currentTemp < 3074) {
+                badge.textContent = 'THỂ LỎNG (KIM LOẠI LỎNG)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-ndamber-500/20 text-ndamber-300 border border-ndamber-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (1021°C – 3074°C), Neodymium ở trạng thái kim loại lỏng chuyển động tự do.`;
+            } else {
+                badge.textContent = 'THỂ KHÍ (HƠI NEODYMIUM)';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-mono font-bold bg-ndcyan-500/20 text-ndcyan-300 border border-ndcyan-400/50';
+                desc.textContent = `Ở ${currentTemp}°C (≥ 3074°C), Neodymium sôi và hóa hơi, các nguyên tử bay hỗn loạn khắp buồng chứa.`;
+            }
+        }
+
+        function drawPhaseSimulation() {
+            const w = phaseCanvas.width;
+            const h = phaseCanvas.height;
+            phaseCtx.clearRect(0, 0, w, h);
+
+            const isSolid = currentTemp < 1021;
+            const isLiquid = currentTemp >= 1021 && currentTemp < 3074;
+            const isGas = currentTemp >= 3074;
+
+            if (isLiquid) {
+                const liqGrad = phaseCtx.createLinearGradient(0, h - 115, 0, h);
+                liqGrad.addColorStop(0, 'rgba(192, 132, 252, 0.14)');
+                liqGrad.addColorStop(1, 'rgba(34, 211, 238, 0.34)');
+                phaseCtx.fillStyle = liqGrad;
+                phaseCtx.fillRect(0, h - 110, w, 110);
+            }
+
+            phaseParticles.forEach(p => {
+                if (isSolid) {
+                    const ratio = Math.max(0.05, (currentTemp + 200) / 1221);
+                    const vib = 0.25 + ratio * 2.1;
+                    p.x = p.homeX + (Math.random() - 0.5) * vib;
+                    p.y = p.homeY + (Math.random() - 0.5) * vib;
+                } else if (isLiquid) {
+                    const speed = 1.2 + ((currentTemp - 1021) / 2053) * 3.0;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 18 || p.x > w - 18) p.vx *= -1;
+                    if (p.y < h - 105 || p.y > h - 15) p.vy *= -1;
+                    if (p.y < h - 105) p.y = h - 102;
+                } else if (isGas) {
+                    const speed = 4.8;
+                    p.x += p.vx * speed;
+                    p.y += p.vy * speed;
+
+                    if (p.x < 15 || p.x > w - 15) p.vx *= -1;
+                    if (p.y < 15 || p.y > h - 50) p.vy *= -1;
+                }
+
+                // Hạt nguyên tử Neodymium ánh bạc hơi ngả tím/lam
+                const grad = phaseCtx.createRadialGradient(p.x - 2, p.y - 2, 1, p.x, p.y, 8);
+                grad.addColorStop(0, '#f8fafc');
+                grad.addColorStop(0.55, '#ddd6fe');
+                grad.addColorStop(1, '#5b21b6');
+
+                phaseCtx.fillStyle = grad;
+                phaseCtx.beginPath();
+                phaseCtx.arc(p.x, p.y, 7.5, 0, Math.PI * 2);
+                phaseCtx.fill();
+            });
+
+            requestAnimationFrame(drawPhaseSimulation);
+        }
+
+        tempSlider.addEventListener('input', (e) => updateTempUI(e.target.value));
+
+
+        /* =========================================================================
+           3. PHÒNG THÍ NGHIỆM NEODYMIUM 3 CHẾ ĐỘ TƯƠNG TÁC
+           ========================================================================= */
+        const ndLabCanvas = document.getElementById('ndLabCanvas');
+        const ndLabCtx = ndLabCanvas.getContext('2d');
+
+        let ndLabMode = 1; // 1: Nam châm Nd2Fe14B & (BH)max, 2: Kính nhị sắc ~580 nm, 3: Laser Nd:YAG 1064 nm
+
+        // Trạng thái Chế độ 1 (Nam châm Nd2Fe14B & so sánh BHmax)
+        let magnetAlignBoost = true;
+        let rotorAngle = 0;
+
+        // Trạng thái Chế độ 2 (Kính nhị sắc / tím hấp thụ ~580 nm: 'daylight' hoặc 'incandescent')
+        let lightSourceMode = 'daylight';
+
+        // Trạng thái Chế độ 3 (Laser thể rắn Nd:YAG 1064 nm)
+        let pumpActive = true;
+        let pulsePhase = 0;
+
+        function resizeNdLabCanvas() {
+            const rect = ndLabCanvas.parentElement.getBoundingClientRect();
+            ndLabCanvas.width = rect.width;
+            ndLabCanvas.height = rect.height;
+        }
+
+        function selectNdLabMode(mode) {
+            ndLabMode = mode;
+
+            [1, 2, 3].forEach(idx => {
+                const btn = document.getElementById(`ndLabBtn${idx}`);
+                if (idx === mode) {
+                    btn.className = 'py-3 px-4 rounded-xl bg-ndviolet-400 text-lab-950 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-ndviolet-500/20';
+                } else {
+                    btn.className = 'py-3 px-4 rounded-xl bg-lab-800 hover:bg-lab-700 text-slate-200 border border-lab-700 font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2';
+                }
+            });
+
+            const sub = document.getElementById('ndLabSubtitle');
+            const eq = document.getElementById('ndLabEquation');
+            const status = document.getElementById('ndLabStatus');
+            const subStatus = document.getElementById('ndLabSubStatus');
+            const actions = document.getElementById('ndLabActions');
+            const expl = document.getElementById('ndLabExplanation');
+
+            if (mode === 1) {
+                sub.textContent = 'HỢP KIM TỪ CỨNG Nd₂Fe₁₄B • MẬT ĐỘ NĂNG LƯỢNG TỪ (BH)max VƯỢT TRỘI';
+                eq.innerHTML = `<span class="text-ndviolet-300">Nd₂Fe₁₄B (Miền từ sắp xếp đồng pha)</span> → <span class="text-ndcyan-300">(BH)max cao</span> • <span class="text-ndamber-300">Quay rotor động cơ & từ thông mạnh</span>`;
+                status.textContent = magnetAlignBoost ? 'Nam châm Nd₂Fe₁₄B đang định hướng miền từ & quay rotor' : 'Chế độ so sánh (BH)max: Nd₂Fe₁₄B vs SmCo & Ferrite';
+                status.className = 'text-ndviolet-300 font-bold';
+                subStatus.textContent = 'So sánh tích năng lượng từ (BH)max: Nd₂Fe₁₄B vượt trội so với Ferrite & SmCo thông thường.';
+
+                actions.innerHTML = `
+                    <button onclick="toggleMagnetBoost()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-ndviolet-400 to-ndindigo-500 hover:from-ndviolet-300 hover:to-ndindigo-400 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-rotate"></i> <span id="magBoostBtnText">${magnetAlignBoost ? 'Đổi chiều từ cực rotor' : 'Bật định hướng miền từ mạnh'}</span>
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-ndviolet-300"><i class="fa-solid fa-circle-info mr-1"></i>Giải thích nam châm Nd₂Fe₁₄B:</strong> Cấu trúc tinh thể tứ giác của pha <strong>Nd₂Fe₁₄B</strong> kết hợp dị hướng từ tinh thể lớn của ion <strong>Nd³⁺</strong> với momen từ cao của sắt (<strong>Fe</strong>), tạo ra tích năng lượng từ cực đại <span class="font-mono text-ndcyan-300">(BH)max</span> rất cao — cho phép chế tạo các nam châm gọn nhẹ nhưng lực hút và lực kháng từ mạnh cho xe điện, tua-bin gió và thiết bị chính xác.`;
+            } else if (mode === 2) {
+                sub.textContent = 'DẢI HẤP THỤ QUANG PHỔ QUANH ~580 nm & HIỆU ỨNG SẮC TÍM / NHỊ SẮC CỦA ION Nd³⁺';
+                eq.innerHTML = `<span class="text-white">Nguồn sáng (Ban ngày / Đèn sợi đốt)</span> → <span class="text-ndindigo-300">Thủy tinh pha Nd³⁺ (hấp thụ ~580 nm)</span> → <span class="text-ndviolet-300">Sắc tím / tím đỏ nhị sắc</span>`;
+                status.textContent = lightSourceMode === 'daylight'
+                    ? 'Ánh sáng ban ngày: Thủy tinh Nd³⁺ ánh tím lam nhã nhặn (Hấp thụ ~580 nm)'
+                    : 'Ánh sáng sợi đốt ấm: Thủy tinh Nd³⁺ ánh tím đỏ / tím hồng (Hấp thụ ~580 nm)';
+                status.className = 'text-ndindigo-300 font-bold';
+                subStatus.textContent = 'Vạch/dải hấp thụ đặc trưng quanh ~580 nm (vàng-lục) làm thay đổi sắc thái nhìn thấy theo nguồn chiếu.';
+
+                actions.innerHTML = `
+                    <button onclick="setLightSourceMode('daylight')" class="px-5 py-2.5 rounded-xl ${lightSourceMode === 'daylight' ? 'bg-ndcyan-400 text-lab-950' : 'bg-lab-800 text-slate-200 border border-lab-600'} font-extrabold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-sun"></i> Ánh sáng Ban ngày
+                    </button>
+                    <button onclick="setLightSourceMode('incandescent')" class="px-5 py-2.5 rounded-xl ${lightSourceMode === 'incandescent' ? 'bg-ndviolet-400 text-lab-950' : 'bg-lab-800 text-slate-200 border border-lab-600'} font-extrabold text-xs sm:text-sm transition flex items-center gap-2">
+                        <i class="fa-solid fa-lightbulb"></i> Ánh sáng Sợi đốt
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-ndindigo-300"><i class="fa-solid fa-eye mr-1"></i>Hiệu ứng kính tím / nhị sắc Neodymium:</strong> Ion <strong>Nd³⁺</strong> có các dải hấp thụ sắc nét trong vùng nhìn thấy (nổi bật quanh <strong>~580 nm</strong>). Khi cắt bớt phần vàng-lục này, ánh sáng truyền qua và phản xạ mang sắc tím xanh dưới ánh sáng ban ngày và chuyển sang tím phớt đỏ dưới ánh đèn sợi đốt giàu tia đỏ-vàng.`;
+            } else if (mode === 3) {
+                sub.textContent = 'LASER THỂ RẮN Nd:YAG (BƯỚC SÓNG 1064 nm) • BƠM QUANG HỌC & HỆ 4 MỨC NĂNG LƯỢNG Nd³⁺';
+                eq.innerHTML = `<span class="text-ndamber-300">Bơm quang học (Đèn chớp / Diode)</span> → <span class="text-ndcyan-300">Tinh thể Nd:YAG (4 mức Nd³⁺)</span> → <span class="text-rose-400">Chùm laser hồng ngoại gần 1064 nm</span>`;
+                status.textContent = pumpActive
+                    ? 'Đang bơm quang học • Phát xạ kích thích ổn định ở 1064 nm'
+                    : 'Đã tạm tắt bơm quang học • Mức năng lượng Nd³⁺ trở về trạng thái nền';
+                status.className = pumpActive ? 'text-ndamber-300 font-bold' : 'text-slate-400 font-bold';
+                subStatus.textContent = 'Buồng cộng hưởng quang học khuếch đại ánh sáng đơn sắc kết hợp ở bước sóng 1064 nm.';
+
+                actions.innerHTML = `
+                    <button onclick="toggleLaserPump()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-ndamber-400 to-ndviolet-500 hover:from-ndamber-300 hover:to-ndviolet-400 text-lab-950 font-extrabold text-xs sm:text-sm shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-power-off"></i> <span id="pumpBtnText">${pumpActive ? 'Tạm dừng bơm quang học' : 'Bật bơm quang học (1064 nm)'}</span>
+                    </button>
+                `;
+
+                expl.innerHTML = `<strong class="text-ndamber-300"><i class="fa-solid fa-bolt mr-1"></i>Nguyên lý laser Nd:YAG 1064 nm:</strong> Nguồn bơm quang học kích thích ion <strong>Nd³⁺</strong> trong tinh thể YAG lên dải bơm, sau đó phân rã không bức xạ nhanh xuống mức laser trên <span class="font-mono text-ndcyan-300">(⁴F₃/₂)</span>. Phát xạ kích thích giữa mức trên và mức laser dưới tạo ra chùm tia <strong>1064 nm</strong> hội tụ cao và ổn định.`;
+            }
+        }
+
+        // Hàm Chế độ 1: Đảo chiều từ cực rotor / nhấn mạnh miền từ Nd2Fe14B
+        function toggleMagnetBoost() {
+            magnetAlignBoost = !magnetAlignBoost;
+            const btnText = document.getElementById('magBoostBtnText');
+            if (btnText) {
+                btnText.textContent = magnetAlignBoost ? 'Đổi chiều từ cực rotor' : 'Bật định hướng miền từ mạnh';
+            }
+        }
+
+        // Hàm Chế độ 2: Chọn nguồn sáng ban ngày hoặc sợi đốt cho kính Nd3+
+        function setLightSourceMode(mode) {
+            lightSourceMode = mode;
+            if (ndLabMode === 2) {
+                selectNdLabMode(2);
+            }
+        }
+
+        // Hàm Chế độ 3: Bật/tắt bơm quang học Laser Nd:YAG
+        function toggleLaserPump() {
+            pumpActive = !pumpActive;
+            if (ndLabMode === 3) {
+                selectNdLabMode(3);
+            }
+        }
+
+        // Vòng lặp vẽ chính của Phòng thí nghiệm Neodymium 3 chế độ
+        function drawNdLab() {
+            const w = ndLabCanvas.width;
+            const h = ndLabCanvas.height;
+            ndLabCtx.clearRect(0, 0, w, h);
+
+            if (ndLabMode === 1) {
+                // --- CHẾ ĐỘ 1: NAM CHÂM Nd2Fe14B, ROTOR & SO SÁNH (BH)max ---
+                const leftCx = w * 0.32;
+                const cy = h * 0.50;
+
+                // Khối nam châm Nd2Fe14B & rotor quay bên trái
+                ndLabCtx.save();
+                ndLabCtx.translate(leftCx, cy);
+
+                // Đường sức từ bao quanh
+                ndLabCtx.strokeStyle = 'rgba(192, 132, 252, 0.25)';
+                ndLabCtx.lineWidth = 1.5;
+                for (let r = 1; r <= 3; r++) {
+                    ndLabCtx.beginPath();
+                    ndLabCtx.ellipse(0, 0, 68 + r * 18, 46 + r * 14, 0, 0, Math.PI * 2);
+                    ndLabCtx.stroke();
+                }
+
+                // Rotor nam châm Nd2Fe14B quay
+                const dir = magnetAlignBoost ? 1 : -1;
+                rotorAngle += 0.03 * dir;
+                ndLabCtx.rotate(rotorAngle);
+
+                ndLabCtx.fillStyle = '#c084fc';
+                ndLabCtx.beginPath();
+                ndLabCtx.roundRect(-62, -22, 62, 44, [10, 0, 0, 10]);
+                ndLabCtx.fill();
+
+                ndLabCtx.fillStyle = '#22d3ee';
+                ndLabCtx.beginPath();
+                ndLabCtx.roundRect(0, -22, 62, 44, [0, 10, 10, 0]);
+                ndLabCtx.fill();
+
+                ndLabCtx.fillStyle = '#04060d';
+                ndLabCtx.font = 'bold 12px JetBrains Mono';
+                ndLabCtx.textAlign = 'center';
+                ndLabCtx.fillText('N • Nd', -31, 4);
+                ndLabCtx.fillText('S • Fe₁₄B', 31, 4);
+
+                ndLabCtx.restore();
+
+                ndLabCtx.fillStyle = '#d8b4fe';
+                ndLabCtx.font = 'bold 11px JetBrains Mono';
+                ndLabCtx.textAlign = 'center';
+                ndLabCtx.fillText('ROTOR NAM CHÂM Nd₂Fe₁₄B', leftCx, cy + 96);
+
+                // Biểu đồ so sánh trực quan tích năng lượng từ (BH)max bên phải
+                const chartX = w * 0.58;
+                const chartW = Math.min(280, w * 0.35);
+                const baseY = h * 0.68;
+
+                ndLabCtx.fillStyle = '#e2e8f0';
+                ndLabCtx.font = 'bold 12px JetBrains Mono';
+                ndLabCtx.textAlign = 'left';
+                ndLabCtx.fillText('So sánh (BH)max tương đối', chartX, h * 0.25);
+
+                const bars = [
+                    { label: 'Nd₂Fe₁₄B', ratio: 1.0, color: '#c084fc', tag: 'Rất cao' },
+                    { label: 'SmCo',     ratio: 0.62, color: '#22d3ee', tag: 'Cao' },
+                    { label: 'Ferrite',  ratio: 0.14, color: '#64748b', tag: 'Thấp' }
+                ];
+
+                bars.forEach((b, idx) => {
+                    const by = h * 0.32 + idx * 46;
+                    ndLabCtx.fillStyle = '#cbd5e1';
+                    ndLabCtx.font = 'bold 11px JetBrains Mono';
+                    ndLabCtx.textAlign = 'left';
+                    ndLabCtx.fillText(`${b.label} (${b.tag})`, chartX, by);
+
+                    // Thanh nền
+                    ndLabCtx.fillStyle = 'rgba(27, 40, 71, 0.8)';
+                    ndLabCtx.beginPath();
+                    ndLabCtx.roundRect(chartX, by + 6, chartW, 14, 7);
+                    ndLabCtx.fill();
+
+                    // Thanh giá trị (BH)max
+                    ndLabCtx.fillStyle = b.color;
+                    ndLabCtx.beginPath();
+                    ndLabCtx.roundRect(chartX, by + 6, chartW * b.ratio, 14, 7);
+                    ndLabCtx.fill();
+                });
+
+            } else if (ndLabMode === 2) {
+                // --- CHẾ ĐỘ 2: KÍNH NHỊ SẮC / TÍM Nd³⁺ & HẤP THỤ QUANH ~580 nm ---
+                const cy = h * 0.46;
+                const glassX = w * 0.52;
+                const glassW = 30;
+                const glassH = 155;
+
+                // Chùm sáng nguồn bên trái (Ban ngày vs Sợi đốt)
+                const isDay = lightSourceMode === 'daylight';
+                ndLabCtx.strokeStyle = isDay ? 'rgba(226, 232, 240, 0.8)' : 'rgba(251, 191, 36, 0.8)';
+                ndLabCtx.lineWidth = 4;
+                ndLabCtx.beginPath();
+                ndLabCtx.moveTo(45, cy - 28);
+                ndLabCtx.lineTo(glassX, cy - 28);
+                ndLabCtx.moveTo(45, cy + 28);
+                ndLabCtx.lineTo(glassX, cy + 28);
+                ndLabCtx.stroke();
+
+                // Thành phần vàng-lục (~580 nm) bị thủy tinh Nd3+ hấp thụ mạnh
+                ndLabCtx.strokeStyle = '#eab308';
+                ndLabCtx.lineWidth = 3;
+                ndLabCtx.beginPath();
+                ndLabCtx.moveTo(45, cy);
+                ndLabCtx.lineTo(glassX, cy);
+                ndLabCtx.stroke();
+
+                ndLabCtx.fillStyle = '#fde047';
+                ndLabCtx.font = 'bold 11px JetBrains Mono';
+                ndLabCtx.textAlign = 'left';
+                ndLabCtx.fillText('Hấp thụ ~580 nm (Nd³⁺)', 48, cy - 10);
+
+                // Tấm thủy tinh pha Neodymium (Nd3+)
+                const gGrad = ndLabCtx.createLinearGradient(glassX, cy - glassH / 2, glassX + glassW, cy + glassH / 2);
+                if (isDay) {
+                    gGrad.addColorStop(0, 'rgba(168, 85, 247, 0.65)');
+                    gGrad.addColorStop(1, 'rgba(99, 102, 241, 0.65)');
+                } else {
+                    gGrad.addColorStop(0, 'rgba(192, 132, 252, 0.68)');
+                    gGrad.addColorStop(1, 'rgba(244, 114, 182, 0.65)');
+                }
+
+                ndLabCtx.fillStyle = gGrad;
+                ndLabCtx.strokeStyle = '#d8b4fe';
+                ndLabCtx.lineWidth = 2;
+                ndLabCtx.beginPath();
+                ndLabCtx.roundRect(glassX, cy - glassH / 2, glassW, glassH, 8);
+                ndLabCtx.fill();
+                ndLabCtx.stroke();
+
+                // Điểm hấp thụ ~580 nm tại kính
+                ndLabCtx.fillStyle = '#f43f5e';
+                ndLabCtx.beginPath();
+                ndLabCtx.arc(glassX + glassW / 2, cy, 5.5, 0, Math.PI * 2);
+                ndLabCtx.fill();
+
+                // Chùm sáng truyền qua mang sắc tím / tím đỏ nhị sắc
+                const outColor = isDay ? 'rgba(165, 180, 252, 0.88)' : 'rgba(244, 114, 182, 0.88)';
+                ndLabCtx.strokeStyle = outColor;
+                ndLabCtx.lineWidth = 4;
+                ndLabCtx.beginPath();
+                ndLabCtx.moveTo(glassX + glassW, cy - 28);
+                ndLabCtx.lineTo(w - 45, cy - 42);
+                ndLabCtx.moveTo(glassX + glassW, cy + 28);
+                ndLabCtx.lineTo(w - 45, cy + 42);
+                ndLabCtx.stroke();
+
+                ndLabCtx.fillStyle = isDay ? '#a5b4fc' : '#f9a8d4';
+                ndLabCtx.font = 'bold 12px JetBrains Mono';
+                ndLabCtx.textAlign = 'right';
+                ndLabCtx.fillText(isDay ? 'Ánh tím lam dịu (Ban ngày)' : 'Ánh tím phớt đỏ (Sợi đốt)', w - 45, cy - 56);
+
+            } else if (ndLabMode === 3) {
+                // --- CHẾ ĐỘ 3: LASER THỂ RẮN Nd:YAG (1064 nm) & HỆ 4 MỨC NĂNG LƯỢNG ---
+                const leftX = w * 0.08;
+                const rodW = Math.min(250, w * 0.34);
+                const rodX = leftX + 45;
+                const cy = h * 0.45;
+                const rodH = 36;
+
+                // Gương phản xạ toàn phần (bên trái) & gương bán mạ (bên phải)
+                ndLabCtx.fillStyle = '#94a3b8';
+                ndLabCtx.fillRect(rodX - 14, cy - 32, 6, 64);
+
+                ndLabCtx.fillStyle = '#22d3ee';
+                ndLabCtx.fillRect(rodX + rodW + 8, cy - 32, 5, 64);
+
+                // Thanh tinh thể Nd:YAG
+                const rodGrad = ndLabCtx.createLinearGradient(rodX, cy - rodH / 2, rodX, cy + rodH / 2);
+                rodGrad.addColorStop(0, pumpActive ? 'rgba(192, 132, 252, 0.55)' : 'rgba(100, 116, 139, 0.35)');
+                rodGrad.addColorStop(0.5, pumpActive ? 'rgba(34, 211, 238, 0.45)' : 'rgba(71, 85, 105, 0.35)');
+                rodGrad.addColorStop(1, pumpActive ? 'rgba(168, 85, 247, 0.55)' : 'rgba(100, 116, 139, 0.35)');
+
+                ndLabCtx.fillStyle = rodGrad;
+                ndLabCtx.strokeStyle = '#c084fc';
+                ndLabCtx.lineWidth = 2;
+                ndLabCtx.beginPath();
+                ndLabCtx.roundRect(rodX, cy - rodH / 2, rodW, rodH, 8);
+                ndLabCtx.fill();
+                ndLabCtx.stroke();
+
+                ndLabCtx.fillStyle = '#ffffff';
+                ndLabCtx.font = 'bold 11px JetBrains Mono';
+                ndLabCtx.textAlign = 'center';
+                ndLabCtx.fillText('TINH THỂ Nd:YAG', rodX + rodW / 2, cy + 4);
+
+                // Đèn bơm quang học phía trên thanh Nd:YAG
+                if (pumpActive) {
+                    pulsePhase += 0.12;
+                    const pulseAlpha = 0.45 + Math.sin(pulsePhase) * 0.25;
+                    ndLabCtx.strokeStyle = `rgba(251, 191, 36, ${pulseAlpha})`;
+                    ndLabCtx.lineWidth = 2;
+                    for (let k = 0; k < 5; k++) {
+                        const px = rodX + 25 + k * ((rodW - 50) / 4);
+                        ndLabCtx.beginPath();
+                        ndLabCtx.moveTo(px, cy - 58);
+                        ndLabCtx.lineTo(px, cy - rodH / 2);
+                        ndLabCtx.stroke();
+                    }
+
+                    // Chùm tia laser hồng ngoại gần 1064 nm phát ra từ gương bán mạ
+                    const beamStartX = rodX + rodW + 13;
+                    const beamEndX = Math.min(w - 30, beamStartX + 180);
+                    ndLabCtx.strokeStyle = '#fb7185';
+                    ndLabCtx.lineWidth = 4.5;
+                    ndLabCtx.beginPath();
+                    ndLabCtx.moveTo(rodX - 8, cy);
+                    ndLabCtx.lineTo(beamEndX, cy);
+                    ndLabCtx.stroke();
+
+                    ndLabCtx.fillStyle = '#fda4af';
+                    ndLabCtx.font = 'bold 11px JetBrains Mono';
+                    ndLabCtx.textAlign = 'left';
+                    ndLabCtx.fillText('Laser 1064 nm', beamStartX + 8, cy - 12);
+                }
+
+                // Sơ đồ rút gọn 4 mức năng lượng của ion Nd3+ bên phải (nếu đủ chiều rộng)
+                if (w > 540) {
+                    const diagX = w * 0.68;
+                    const diagW = Math.min(185, w * 0.26);
+                    ndLabCtx.fillStyle = '#cbd5e1';
+                    ndLabCtx.font = 'bold 11px JetBrains Mono';
+                    ndLabCtx.textAlign = 'left';
+                    ndLabCtx.fillText('4 Mức năng lượng Nd³⁺', diagX, cy - 66);
+
+                    const levels = [
+                        { y: cy - 48, label: 'Mức bơm (Pump)', col: '#fbbf24' },
+                        { y: cy - 22, label: '⁴F₃/₂ (Laser trên)', col: '#22d3ee' },
+                        { y: cy + 6,  label: 'Laser dưới', col: '#c084fc' },
+                        { y: cy + 34, label: 'Mức nền (⁴I₉/₂)', col: '#94a3b8' }
+                    ];
+
+                    levels.forEach(lv => {
+                        ndLabCtx.strokeStyle = lv.col;
+                        ndLabCtx.lineWidth = 2;
+                        ndLabCtx.beginPath();
+                        ndLabCtx.moveTo(diagX, lv.y);
+                        ndLabCtx.lineTo(diagX + diagW * 0.55, lv.y);
+                        ndLabCtx.stroke();
+
+                        ndLabCtx.fillStyle = lv.col;
+                        ndLabCtx.font = '10px JetBrains Mono';
+                        ndLabCtx.fillText(lv.label, diagX + diagW * 0.58, lv.y + 3);
+                    });
+
+                    if (pumpActive) {
+                        // Mũi tên chuyển mức laser 1064 nm
+                        ndLabCtx.strokeStyle = '#fb7185';
+                        ndLabCtx.lineWidth = 2;
+                        ndLabCtx.beginPath();
+                        ndLabCtx.moveTo(diagX + diagW * 0.25, cy - 20);
+                        ndLabCtx.lineTo(diagX + diagW * 0.25, cy + 4);
+                        ndLabCtx.stroke();
+                    }
+                }
+            }
+
+            requestAnimationFrame(drawNdLab);
+        }
+
+
+        /* =========================================================================
+           KHỞI CHẠY TẤT CẢ MÔ HÌNH KHI TẢI XONG TRANG
+           ========================================================================= */
+        window.addEventListener('resize', () => {
+            resizeAtomCanvas();
+            initPhaseParticles();
+            resizeNdLabCanvas();
+        });
+
+        window.onload = function () {
+            resizeAtomCanvas();
+            setAtomIonState(false);
+            drawAtom();
+
+            initPhaseParticles();
+            updateTempUI(25);
+            drawPhaseSimulation();
+
+            resizeNdLabCanvas();
+            selectNdLabMode(1);
+            drawNdLab();
+        };
+    </script>
+</body>
+</html>
